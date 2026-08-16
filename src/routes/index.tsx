@@ -44,25 +44,30 @@ function Dashboard() {
 
   return (
     <div className="p-6 max-w-6xl mx-auto">
-      <h1 className="text-3xl font-bold text-stone-700 flex items-center gap-2">
-        <img src="/vite.svg" alt="" className="w-8 h-8" />
-        {storeConfig.nome}
-      </h1>
-      <p className="text-stone-600 mb-6">Dashboard – visão geral da sua clínica</p>
+      {/* Cabeçalho com logo grande e redonda */}
+      <div className="flex items-center gap-4 mb-2">
+        <img src="/wendy.png" alt="Wendy Wafay" className="w-20 h-20 object-contain rounded-full border-2 border-pink-500 shadow-md" />
+        <div>
+          <h1 className="text-3xl font-bold text-stone-700">
+            {storeConfig.nome}
+          </h1>
+          <p className="text-stone-600 text-sm">Painel de controle – gerencie seus serviços e agendamentos</p>
+        </div>
+      </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <Link to="/servicos" className="bg-white p-6 rounded-xl shadow-md border border-stone-200 hover:shadow-lg transition block">
+        <Link to="/servicos" className="bg-white p-6 rounded-xl shadow-md border border-pink-200 hover:shadow-lg transition block">
           <div className="flex items-center gap-3">
-            <Sparkles className="w-8 h-8 text-stone-600" />
+            <Sparkles className="w-8 h-8 text-pink-500" />
             <div>
               <p className="text-sm text-stone-500">Serviços cadastrados</p>
               <p className="text-2xl font-bold">{totalServicos}</p>
             </div>
           </div>
         </Link>
-        <Link to="/agendamentos" className="bg-white p-6 rounded-xl shadow-md border border-stone-200 hover:shadow-lg transition block">
+        <Link to="/agendamentos" className="bg-white p-6 rounded-xl shadow-md border border-orange-200 hover:shadow-lg transition block">
           <div className="flex items-center gap-3">
-            <CalendarDays className="w-8 h-8 text-stone-600" />
+            <CalendarDays className="w-8 h-8 text-orange-500" />
             <div>
               <p className="text-sm text-stone-500">Agendamentos confirmados</p>
               <p className="text-2xl font-bold">{totalAgendamentos}</p>
@@ -72,10 +77,10 @@ function Dashboard() {
         <Link
           to="/agendamentos"
           search={{ filtro: 'hoje' }}
-          className="bg-white p-6 rounded-xl shadow-md border border-stone-200 hover:shadow-lg transition block"
+          className="bg-white p-6 rounded-xl shadow-md border border-yellow-200 hover:shadow-lg transition block"
         >
           <div className="flex items-center gap-3">
-            <Users className="w-8 h-8 text-stone-600" />
+            <Users className="w-8 h-8 text-yellow-500" />
             <div>
               <p className="text-sm text-stone-500">Agendamentos hoje</p>
               <p className="text-2xl font-bold">{agendamentosHoje}</p>
@@ -85,13 +90,13 @@ function Dashboard() {
       </div>
 
       <div className="mt-8 flex gap-4 flex-wrap">
-        <Link to="/servicos" className="bg-stone-700 text-white px-6 py-3 rounded-lg hover:bg-stone-800 transition">
+        <Link to="/servicos" className="bg-pink-600 text-white px-6 py-3 rounded-lg hover:bg-pink-700 transition shadow-md hover:shadow-lg">
           Gerenciar Serviços
         </Link>
-        <Link to="/catalogo" className="bg-neutral-700 text-white px-6 py-3 rounded-lg hover:bg-neutral-800 transition">
+        <Link to="/catalogo" className="bg-orange-500 text-white px-6 py-3 rounded-lg hover:bg-orange-600 transition shadow-md hover:shadow-lg">
           Ver Catálogo
         </Link>
-        <Link to="/agendamentos" className="bg-stone-700 text-white px-6 py-3 rounded-lg hover:bg-stone-800 transition">
+        <Link to="/agendamentos" className="bg-pink-600 text-white px-6 py-3 rounded-lg hover:bg-pink-700 transition shadow-md hover:shadow-lg">
           Ver Agendamentos
         </Link>
       </div>

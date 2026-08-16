@@ -38,18 +38,22 @@ function Catalogo() {
 
   return (
     <div className="p-6 max-w-6xl mx-auto">
-{auth.estaAutenticado() && (
-  <Link to="/" className="inline-flex items-center gap-2 text-stone-700 hover:text-stone-900 mb-4 transition">
-    <ArrowLeft className="w-4 h-4" />
-    Voltar ao Dashboard
-  </Link>
-)}
+      {auth.estaAutenticado() && (
+        <Link to="/" className="inline-flex items-center gap-2 text-stone-700 hover:text-stone-900 mb-4 transition">
+          <ArrowLeft className="w-4 h-4" />
+          Voltar ao Dashboard
+        </Link>
+      )}
 
-      <div className="flex items-center gap-2 text-stone-700 mb-4">
-        <img src="/vite.svg" alt="" className="w-8 h-8" />
-        <h1 className="text-3xl font-bold">Catálogo de Serviços</h1>
+      {/* Cabeçalho com logo grande e redonda (substitui o /vite.svg) */}
+      <div className="flex items-center gap-4 mb-2">
+        <img src="/wendy.png" alt="Wendy Wafay" className="w-20 h-20 object-contain rounded-full border-2 border-[#D81B60] shadow-md" />
+        <div>
+          <h1 className="text-3xl font-bold text-stone-700">Catálogo de Serviços</h1>
+          <p className="text-stone-600 text-sm">Escolha um serviço e agende o melhor horário para você.</p>
+        </div>
       </div>
-      <p className="text-stone-600 mb-6">Escolha um serviço e agende o melhor horário para você.</p>
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {servicos.map(servico => (
           <Link key={servico.id} to={`/catalogo/${servico.id}`} className="block">

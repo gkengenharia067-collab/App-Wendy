@@ -47,7 +47,7 @@ export function RequireAuth({ children }: { children: React.ReactNode }) {
               placeholder="Senha"
               value={senha}
               onChange={(e) => setSenha(e.target.value)}
-              className="w-full border border-stone-300 rounded-lg px-4 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-stone-500"
+              className="w-full border border-stone-300 rounded-lg px-4 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-pink-500"
               autoFocus
             />
             <button
@@ -61,7 +61,7 @@ export function RequireAuth({ children }: { children: React.ReactNode }) {
           {erro && <p className="text-red-500 text-sm mt-2">Senha incorreta</p>}
           <button
             type="submit"
-            className="w-full bg-stone-700 text-white py-2 rounded-lg hover:bg-stone-800 transition mt-4"
+            className="w-full bg-pink-700 text-white py-2 rounded-lg hover:bg-pink-800 transition mt-4"
           >
             Entrar
           </button>

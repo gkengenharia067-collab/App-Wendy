@@ -200,7 +200,7 @@ function DetalhesServico() {
                   onClick={() => setHorarioSelecionado(h)}
                   className={`py-2 px-3 rounded-lg border ${
                     horarioSelecionado === h
-                      ? 'bg-stone-700 text-white border-stone-700'
+                      ? 'bg-pink-700 text-white border-pink-700'
                       : 'bg-white border-stone-300 hover:bg-stone-50'
                   }`}
                 >
@@ -238,7 +238,7 @@ function DetalhesServico() {
                 <button
                   onClick={handleAgendar}
                   disabled={agendando}
-                  className="w-full bg-stone-700 text-white py-3 rounded-lg hover:bg-stone-800 transition flex items-center justify-center gap-2 disabled:opacity-50"
+                  className="w-full bg-pink-700 text-white py-3 rounded-lg hover:bg-pink-800 transition flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   <Sparkles className="w-5 h-5" />
                   {agendando ? 'Agendando...' : 'Agendar e enviar WhatsApp'}

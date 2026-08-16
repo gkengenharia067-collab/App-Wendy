@@ -112,7 +112,7 @@ function Agendamentos() {
         </h1>
         <button
           onClick={handleLimparOrfaos}
-          className="inline-flex items-center gap-2 bg-stone-600 text-white px-4 py-2 rounded-lg hover:bg-stone-700 transition text-sm self-start md:self-auto"
+          className="inline-flex items-center gap-2 bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition text-sm self-start md:self-auto"
         >
           <Wand2 className="w-4 h-4" />
           Limpar agendamentos órfãos
@@ -129,7 +129,7 @@ function Agendamentos() {
             key={f.key}
             onClick={() => setFiltro(f.key)}
             className={`px-4 py-2 rounded-lg text-sm ${
-              filtro === f.key ? 'bg-stone-700 text-white' : 'bg-stone-200 text-stone-700'
+              filtro === f.key ? 'bg-pink-700 text-white' : 'bg-stone-200 text-stone-700'
             }`}
           >
             {f.label}
@@ -174,14 +174,14 @@ function Agendamentos() {
                 {a.status !== 'cancelado' && (
                   <button
                     onClick={() => handleCancelar(a.id)}
-                    className="bg-stone-500 text-white px-3 py-2 rounded-lg text-sm hover:bg-stone-600 transition"
+                    className="bg-orange-500 text-white px-3 py-2 rounded-lg text-sm hover:bg-orange-600 transition"
                   >
                     Cancelar
                   </button>
                 )}
                 <button
                   onClick={() => handleRemover(a.id)}
-                  className="bg-stone-500 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-1 hover:bg-stone-600 transition"
+                  className="bg-orange-500 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-1 hover:bg-orange-600 transition"
                 >
                   <Trash2 className="w-4 h-4" />
                   Remover
